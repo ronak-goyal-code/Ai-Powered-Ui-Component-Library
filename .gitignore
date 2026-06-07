@@ -1,0 +1,59 @@
+# Node
+**/node_modules/
+node_modules/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+/backend/.env
+/frontend/.env
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+*.log
+
+# Build outputs
+dist/
+build/
+/out/
+
+# Vite / frontend
+/.turbo
+/.parcel-cache
+/.eslintcache
+/coverage
+/.cache
+.pnp.*
+
+# Frameworks
+/.next
+/.nuxt
+/.vercel
+
+# Prisma
+/prisma/migrations/
+*.db
+
+# OS
+.DS_Store
+
+# IDEs and editors
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Project-specific
+/frontend/dist
+/backend/dist
+
+# Ignore local generated files
+*.local
+
+# Misc
+*.tgz
